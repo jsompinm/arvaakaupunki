@@ -1,0 +1,34 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Node / JavaScript
+node_modules/
+dist/
+build/
+.npmrc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Misc
+coverage/
+logs/
